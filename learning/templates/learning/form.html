@@ -1,0 +1,1 @@
+{% extends 'learning/base.html' %}{% block title %}{{ title }} | LearnHub{% endblock %}{% block content %}<section class="panel form-panel"><a class="back" href="{% url 'dashboard' %}">← Dashboard</a><h1>{{ title }}</h1><form method="post" class="stack-form">{% csrf_token %}{{ form.as_p }}<button class="btn">Save</button></form></section>{% endblock %}
